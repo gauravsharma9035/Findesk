@@ -8,7 +8,7 @@ export const signin =(formData, openSnackbar, setLoading) => async(dispatch) => 
         //login the user
         const { data } = await api.signIn(formData)
 
-        dispatch({ type: AUTH, data})
+        dispatch({ type: AUTH, data})         
         // setLoading(false)
         openSnackbar("Signin successfull")
         // history.push('/dashboard')
