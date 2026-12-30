@@ -1,0 +1,43 @@
+.header {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    height: 60px;
+    border-bottom: 1px solid #E2E8F0;
+    padding-right: 30px;
+    background-color: #FFFFFF;
+  }
+
+
+  .header2 {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 60px;
+    border-bottom: 1px solid #E2E8F0;
+    padding-left: 20px;
+    background-color: #FFFFFF;
+  }
+
+  .logo {
+    width: 70px;
+    height: 70px;
+  }
+  
+  .login {
+    border: none;
+    padding: 10px 24px;
+    border-radius: 50px;
+    background-color: #2563EB;
+    color: #FFFFFF;
+    cursor: pointer;
+    font-size: 15px;
+    font-weight: 500;
+    outline: none;
+    margin-right: 20px;
+    transition: background-color 0.2s ease;
+  }
+
+  .login:hover {
+    background-color: #1D4ED8;
+  }
